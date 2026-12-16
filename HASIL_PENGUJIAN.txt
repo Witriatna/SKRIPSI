@@ -1,0 +1,6 @@
+Pengujian lokal otomatis: 3 test lulus; 1 test UI dilewati (Streamlit tidak terpasang).
+Default grid retraining lulus smoke test menggunakan satu fixture, tanpa menyimpan kandidat ke paket.
+Model asli: metrik seluruh 105 data uji cocok dengan evaluasi ekspor (toleransi 4 desimal).
+12 file snapshot model/data/evaluasi dicek identik dengan paket revisi.
+Versi lingkungan uji: sklearn 1.8.0, XGBoost 3.1.3, numpy 2.3.5, OpenCV 4.13.0.
+Belum diuji: Streamlit/Windows, inferensi SegFormer, koneksi PostgreSQL dan hosting.

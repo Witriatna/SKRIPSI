@@ -1,0 +1,16 @@
+.streamlit/secrets.toml
+.venv/
+__pycache__/
+*.pyc
+data/
+# File lokal: kredensial, data penelitian, foto, penyimpanan tambahan
+.venv/
+data/
+*.sqlite3*
+__pycache__/
+# Model dapat memuat representasi data latih; simpan privat.
+models/
+evaluasi/
+candidate_*.zip
+*.sqlite3-shm
+*.sqlite3-wal
