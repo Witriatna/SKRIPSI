@@ -1,4 +1,4 @@
-"""SkyAir — model penelitian Drive 15 Desember 2026 (sky masking)."""
+
 from pathlib import Path
 from io import BytesIO
 import hmac
@@ -94,7 +94,7 @@ def sky_overlay(bgr, mask):
 def show_sky_validation(bgr, fraction, mask):
     st.metric("Estimasi area langit", f"{fraction:.1%}")
     if not is_valid_sky(fraction):
-        st.warning("Foto ditolak: area langit kurang dari 20% (aturan aplikasi sementara).")
+        st.warning("Foto ditolak: area langit kurang dari 20%.")
     elif fraction < REVIEW_FRACTION:
         st.warning("Area langit di bawah 50%; periksa mask. Ambang ini untuk peninjauan, bukan bukti validitas.")
     else:

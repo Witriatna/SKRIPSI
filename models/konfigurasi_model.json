@@ -1,0 +1,50 @@
+{
+  "sklearn": "1.6.1",
+  "xgboost": "3.4.1",
+  "opencv": "4.14.0",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "joblib": "1.6.0",
+  "features": [
+    "R_mean",
+    "R_std",
+    "G_mean",
+    "G_std",
+    "B_mean",
+    "B_std",
+    "H_mean",
+    "H_std",
+    "S_mean",
+    "S_std",
+    "V_mean",
+    "V_std",
+    "brightness",
+    "contrast",
+    "contrast_brightness_ratio"
+  ],
+  "image_size": [
+    256,
+    256
+  ],
+  "masking": true,
+  "train_regions": [
+    "Cileungsi",
+    "Cibinong",
+    "SetuSari",
+    "SungaiLakam"
+  ],
+  "segformer_model_id": "nvidia/segformer-b0-finetuned-ade-512-512",
+  "segformer_revision": "main",
+  "sky_id": 2,
+  "transformers": "5.24.1",
+  "huggingface_hub": "1.33.0",
+  "torch": "2.14.1+cu130",
+  "sky_review_coverage_pct": 50.0,
+  "excluded_filenames": [],
+  "feature_mode": "sky",
+  "mask_grid_size": [
+    256,
+    256
+  ],
+  "feature_preprocessing": "cv2 INTER_AREA RGB 256x256, boolean mask"
+}

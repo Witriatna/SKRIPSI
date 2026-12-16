@@ -1,16 +1,25 @@
-.streamlit/secrets.toml
+# Virtual environment
 .venv/
+venv/
+
+# Python cache
 __pycache__/
 *.pyc
-data/
-# File lokal: kredensial, data penelitian, foto, penyimpanan tambahan
-.venv/
-data/
-*.sqlite3*
-__pycache__/
-# Model dapat memuat representasi data latih; simpan privat.
-models/
-evaluasi/
-candidate_*.zip
-*.sqlite3-shm
-*.sqlite3-wal
+*.pyo
+.pytest_cache/
+
+# Credentials
+.streamlit/secrets.toml
+.env
+.env.*
+
+# Temporary files
+*.log
+*.tmp
+
+# System files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/

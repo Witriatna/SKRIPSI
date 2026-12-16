@@ -1,0 +1,20 @@
+{
+  "SVR": {
+    "params": {
+      "model__C": 1,
+      "model__epsilon": 0.2,
+      "model__gamma": 0.01
+    },
+    "cv_mae": 32.72100840877954
+  },
+  "XGBoost": {
+    "params": {
+      "model__colsample_bytree": 0.8,
+      "model__learning_rate": 0.03,
+      "model__max_depth": 2,
+      "model__n_estimators": 100,
+      "model__subsample": 1.0
+    },
+    "cv_mae": 35.91680669784546
+  }
+}

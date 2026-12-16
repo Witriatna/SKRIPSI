@@ -1,0 +1,520 @@
+Id_foto,Filename_Langit,Filename_AQI,wilayah,titik_lokasi,koordinat_gps,perangkat,Nilai_AQI,Kategori_AQI,wilayah_asli,group_lokasi,aqi
+F001,Bekasi_20261013_1046_Langit.jpg,Bekasi_20261013_1046_AQI.jpg,Bekasi,tidak sesuai,"-6.273405, 106.918284",Samsung A52 5G,161,Sangat Tidak Sehat,Bekasi,Bekasi,161
+F002,Bekasi_20261013_1259_Langit.jpg,Bekasi_20261013_1259_AQI.jpg,Bekasi,tidak sesuai,"-6.273405, 106.918285",Samsung A52 5G,167,Sangat Tidak Sehat,Bekasi,Bekasi,167
+F003,Bekasi_20261013_1558_Langit.jpg,Bekasi_20261013_1558_AQI.jpg,Bekasi,tidak sesuai,"-6.273405, 106.918286",Samsung A52 5G,167,Sangat Tidak Sehat,Bekasi,Bekasi,167
+F004,BojongKoneng_20261004_1058_Langit.jpg,BojongKoneng_20261004_1058_AQI.jpg,BojongKoneng,tidak sesuai,"-6.587082, 106.886995",Samsung A52 5G,153,Sangat Tidak Sehat,BojongKoneng,BojongKoneng,153
+F005,BojongKoneng_20261004_1228_Langit.jpg,BojongKoneng_20261004_1228_AQI.jpg,BojongKoneng,tidak sesuai,"-6.587082, 106.886995",Samsung A52 5G,136,Tidak Sehat,BojongKoneng,BojongKoneng,136
+F006,Cibinong_20260819_1046_Langit.jpg,Cibinong_20260819_1046_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,117,Tidak Sehat,Cibinong,Cibinong,117
+F007,Cibinong_20260819_1252_Langit.jpg,Cibinong_20260819_1252_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,120,Tidak Sehat,Cibinong,Cibinong,120
+F008,Cibinong_20260819_1556_Langit.jpg,Cibinong_20260819_1556_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,112,Tidak Sehat,Cibinong,Cibinong,112
+F009,Cibinong_20260820_1040_Langit.jpg,Cibinong_20260820_1040_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,134,Tidak Sehat,Cibinong,Cibinong,134
+F010,Cibinong_20260820_1259_Langit.jpg,Cibinong_20260820_1259_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,134,Tidak Sehat,Cibinong,Cibinong,134
+F011,Cibinong_20260820_1545_Langit.jpg,Cibinong_20260820_1545_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,125,Tidak Sehat,Cibinong,Cibinong,125
+F012,Cibinong_20260824_1043_Langit.jpg,Cibinong_20260824_1043_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,146,Tidak Sehat,Cibinong,Cibinong,146
+F013,Cibinong_20260824_1208_Langit.jpg,Cibinong_20260824_1208_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,159,Sangat Tidak Sehat,Cibinong,Cibinong,159
+F014,Cibinong_20260824_1514_Langit.jpg,Cibinong_20260824_1514_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,136,Tidak Sehat,Cibinong,Cibinong,136
+F015,Cibinong_20260826_1208_Langit.jpg,Cibinong_20260826_1208_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,128,Tidak Sehat,Cibinong,Cibinong,128
+F016,Cibinong_20260826_1507_Langit.jpg,Cibinong_20260826_1507_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,136,Tidak Sehat,Cibinong,Cibinong,136
+F017,Cibinong_20260827_1014_Langit.jpg,Cibinong_20260827_1014_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,141,Tidak Sehat,Cibinong,Cibinong,141
+F018,Cibinong_20260827_1520_Langit.jpg,Cibinong_20260827_1520_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,134,Tidak Sehat,Cibinong,Cibinong,134
+F019,Cibinong_20260831_1014_Langit.jpg,Cibinong_20260831_1014_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,136,Tidak Sehat,Cibinong,Cibinong,136
+F020,Cibinong_20260831_1232_Langit.jpg,Cibinong_20260831_1232_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,142,Tidak Sehat,Cibinong,Cibinong,142
+F021,Cibinong_20260831_1501_Langit.jpg,Cibinong_20260831_1501_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,135,Tidak Sehat,Cibinong,Cibinong,135
+F022,Cibinong_20260901_1544_Langit.jpg,Cibinong_20260901_1544_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,120,Tidak Sehat,Cibinong,Cibinong,120
+F023,Cibinong_20260902_1055_Langit.jpg,Cibinong_20260902_1055_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,133,Tidak Sehat,Cibinong,Cibinong,133
+F024,Cibinong_20260902_1234_Langit.jpg,Cibinong_20260902_1234_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,133,Tidak Sehat,Cibinong,Cibinong,133
+F025,Cibinong_20260902_1520_Langit.jpg,Cibinong_20260902_1520_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,121,Tidak Sehat,Cibinong,Cibinong,121
+F026,Cibinong_20260903_1040_Langit.jpg,Cibinong_20260903_1040_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,149,Tidak Sehat,Cibinong,Cibinong,149
+F027,Cibinong_20260903_1524_Langit.jpg,Cibinong_20260903_1524_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,155,Sangat Tidak Sehat,Cibinong,Cibinong,155
+F028,Cibinong_20260907_1058_Langit.jpg,Cibinong_20260907_1058_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,134,Tidak Sehat,Cibinong,Cibinong,134
+F029,Cibinong_20260907_1234_Langit.jpg,Cibinong_20260907_1234_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,120,Tidak Sehat,Cibinong,Cibinong,120
+F030,Cibinong_20260907_1559_Langit.jpg,Cibinong_20260907_1559_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,109,Tidak Sehat,Cibinong,Cibinong,109
+F031,Cibinong_20260908_1040_Langit.jpg,CIbinong_20260908_1040_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,137,Tidak Sehat,Cibinong,Cibinong,137
+F032,Cibinong_20260908_1206_Langit.jpg,Cibinong_20260908_1206_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,133,Tidak Sehat,Cibinong,Cibinong,133
+F033,Cibinong_20260908_1533_Langit.jpg,Cibinong_20260908_1533_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,128,Tidak Sehat,Cibinong,Cibinong,128
+F034,Cibinong_20260909_1038_Langit.jpg,Cibinong_20260909_1038_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,126,Tidak Sehat,Cibinong,Cibinong,126
+F035,Cibinong_20260910_1028_Langit.jpg,Cibinong_20260910_1028_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,154,Sangat Tidak Sehat,Cibinong,Cibinong,154
+F036,Cibinong_20260910_1244_Langit.jpg,Cibinong_20260910_1244_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,158,Sangat Tidak Sehat,Cibinong,Cibinong,158
+F037,Cibinong_20260910_1532_Langit.jpg,Cibinong_20260910_1532_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,150,Sangat Tidak Sehat,Cibinong,Cibinong,150
+F038,Cibinong_20260914_1240_Langit.jpg,Cibinong_20260914_1240_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,126,Tidak Sehat,Cibinong,Cibinong,126
+F039,Cibinong_20260914_1535_Langit.jpg,Cibinong_20260914_1535_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,140,Tidak Sehat,Cibinong,Cibinong,140
+F040,Cibinong_20260915_1045_Langit.jpg,Cibinong_20260915_1045_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,128,Tidak Sehat,Cibinong,Cibinong,128
+F041,Cibinong_20260915_1222_Langit.jpg,Cibinong_20260915_1222_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,142,Tidak Sehat,Cibinong,Cibinong,142
+F042,Cibinong_20260915_1543_Langit.jpg,Cibinong_20260915_1543_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,123,Tidak Sehat,Cibinong,Cibinong,123
+F043,Cibinong_20260916_1047_Langit.jpg,Cibinong_20260916_1047_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,125,Tidak Sehat,Cibinong,Cibinong,125
+F044,Cibinong_20260916_1242_Langit.jpg,Cibinong_20260916_1242_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,108,Tidak Sehat,Cibinong,Cibinong,108
+F045,Cibinong_20260916_1506_Langit.jpg,Cibinong_20260916_1506_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,102,Tidak Sehat,Cibinong,Cibinong,102
+F046,Cibinong_20260917_1033_Langit.jpg,Cibinong_20260917_1033_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,137,Tidak Sehat,Cibinong,Cibinong,137
+F047,Cibinong_20260917_1206_Langit.jpg,Cibinong_20260917_1206_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,142,Tidak Sehat,Cibinong,Cibinong,142
+F048,Cibinong_20260917_1533_Langit.jpg,Cibinong_20260917_1533_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,116,Tidak Sehat,Cibinong,Cibinong,116
+F049,Cibinong_20260921_1041_Langit.jpg,Cibinong_20260921_1041_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,140,Tidak Sehat,Cibinong,Cibinong,140
+F050,Cibinong_20260921_1251_Langit.jpg,Cibinong_20260921_1251_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,135,Tidak Sehat,Cibinong,Cibinong,135
+F051,Cibinong_20260921_1521_Langit.jpg,Cibinong_20260921_1521_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,128,Tidak Sehat,Cibinong,Cibinong,128
+F052,Cibinong_20260922_1029_Langit.jpg,Cibinong_20260922_1029_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,154,Sangat Tidak Sehat,Cibinong,Cibinong,154
+F053,Cibinong_20260922_1251_Langit.jpg,Cibinong_20260922_1251_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,123,Tidak Sehat,Cibinong,Cibinong,123
+F054,Cibinong_20260922_1518_Langit.jpg,Cibinong_20260922_1518_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,123,Tidak Sehat,Cibinong,Cibinong,123
+F055,Cibinong_20260923_1529_Langit.jpg,Cibinong_20260923_1529_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,134,Tidak Sehat,Cibinong,Cibinong,134
+F056,Cibinong_20260924_1055_Langit.jpg,Cibinong_20260924_1055_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,154,Sangat Tidak Sehat,Cibinong,Cibinong,154
+F057,Cibinong_20260924_1247_Langit.jpg,Cibinong_20260924_1247_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,130,Tidak Sehat,Cibinong,Cibinong,130
+F058,Cibinong_20260924_1548_Langit.jpg,Cibinong_20260924_1548_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,167,Sangat Tidak Sehat,Cibinong,Cibinong,167
+F059,Cibinong_20260928_1234_Langit.jpg,Cibinong_20260928_1234_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,147,Tidak Sehat,Cibinong,Cibinong,147
+F060,Cibinong_20260928_1506_Langit.jpg,Cibinong_20260928_1506_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,127,Tidak Sehat,Cibinong,Cibinong,127
+F061,Cibinong_20260929_1006_Langit.jpg,Cibinong_20260929_1006_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,114,Tidak Sehat,Cibinong,Cibinong,114
+F062,Cibinong_20260929_1225_Langit.jpg,Cibinong_20260929_1225_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,135,Tidak Sehat,Cibinong,Cibinong,135
+F063,Cibinong_20260929_1516_Langit.jpg,Cibinong_20260929_1516_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,118,Tidak Sehat,Cibinong,Cibinong,118
+F064,Cibinong_20260930_1026_Langit.jpg,Cibinong_20260930_1026_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,89,Buruk,Cibinong,Cibinong,89
+F065,Cibinong_20260930_1228_Langit.jpg,Cibinong_20260930_1228_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,74,Buruk,Cibinong,Cibinong,74
+F066,Cibinong_20260930_1535_Langit.jpg,Cibinong_20260930_1535_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,161,Sangat Tidak Sehat,Cibinong,Cibinong,161
+F067,Cibinong_20261001_1021_Langit.jpg,Cibinong_20261001_1021_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,132,Tidak Sehat,Cibinong,Cibinong,132
+F068,Cibinong_20261001_1521_Langit.jpg,Cibinong_20261001_1521_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,140,Tidak Sehat,Cibinong,Cibinong,140
+F069,Cibinong_20261005_1031_Langit.jpg,Cibinong_20261005_1031_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,131,Tidak Sehat,Cibinong,Cibinong,131
+F070,Cibinong_20261005_1508_Langit.jpg,Cibinong_20261005_1508_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,123,Tidak Sehat,Cibinong,Cibinong,123
+F071,Cibinong_20261006_1025_Langit.jpg,Cibinong_20261006_1025_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,137,Tidak Sehat,Cibinong,Cibinong,137
+F073,Cibinong_20261006_1558_Langit.jpg,Cibinong_20261006_1558_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,133,Tidak Sehat,Cibinong,Cibinong,133
+F074,Cibinong_20261007_1212_Langit.jpg,Cibinong_20261007_1212_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,132,Tidak Sehat,Cibinong,Cibinong,132
+F075,Cibinong_20261007_1534_Langit.jpg,Cibinong_20261007_1534_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,131,Tidak Sehat,Cibinong,Cibinong,131
+F076,Cibinong_20261008_1249_Langit.jpg,Cibinong_20261008_1249_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,129,Tidak Sehat,Cibinong,Cibinong,129
+F077,Cibinong_20261008_1534_Langit.jpg,Cibinong_20261008_1534_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,142,Tidak Sehat,Cibinong,Cibinong,142
+F078,Cibinong_20261012_1041_Langit.jpg,Cibinong_20261012_1041_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,143,Tidak Sehat,Cibinong,Cibinong,143
+F079,Cibinong_20261012_1235_Langit.jpg,Cibinong_20261012_1235_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,127,Tidak Sehat,Cibinong,Cibinong,127
+F080,Cibinong_20261012_1526_Langit.jpg,Cibinong_20261012_1526_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,130,Tidak Sehat,Cibinong,Cibinong,130
+F081,Cibinong_20261014_1112_Langit.jpg,Cibinong_20261014_1112_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,141,Tidak Sehat,Cibinong,Cibinong,141
+F082,Cibinong_20261014_1239_Langit.jpg,Cibinong_20261014_1239_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,148,Tidak Sehat,Cibinong,Cibinong,148
+F083,Cibinong_20261014_1517_Langit.jpg,Cibinong_20261014_1517_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,158,Sangat Tidak Sehat,Cibinong,Cibinong,158
+F084,Cibinong_20261015_1034_Langit.jpg,Cibinong_20261015_1034_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,178,Sangat Tidak Sehat,Cibinong,Cibinong,178
+F085,Cibinong_20261015_1248_Langit.jpg,Cibinong_20261015_1248_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,163,Sangat Tidak Sehat,Cibinong,Cibinong,163
+F086,Cibinong_20261015_1523_Langit.jpg,Cibinong_20261015_1523_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,183,Sangat Tidak Sehat,Cibinong,Cibinong,183
+F087,Cibinong_20261019_1014_Langit.jpg,Cibinong_20261019_1014_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,131,Tidak Sehat,Cibinong,Cibinong,131
+F088,Cibinong_20261019_1244_Langit.jpg,Cibinong_20261019_1244_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,126,Tidak Sehat,Cibinong,Cibinong,126
+F089,Cibinong_20261019_1600_Langit.jpg,Cibinong_20261019_1600_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,125,Tidak Sehat,Cibinong,Cibinong,125
+F090,Cibinong_20261020_1007_Langit.jpg,Cibinong_20261020_1007_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,151,Sangat Tidak Sehat,Cibinong,Cibinong,151
+F091,Cibinong_20261020_1206_Langit.jpg,Cibinong_20261020_1206_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,163,Sangat Tidak Sehat,Cibinong,Cibinong,163
+F092,Cibinong_20261020_1515_Langit.jpg,Cibinong_20261020_1515_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,151,Sangat Tidak Sehat,Cibinong,Cibinong,151
+F093,Cibinong_20261021_1047_Langit.jpg,Cibinong_20261021_1047_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,165,Sangat Tidak Sehat,Cibinong,Cibinong,165
+F094,Cibinong_20261021_1226_Langit.jpg,Cibinong_20261021_1226_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,145,Tidak Sehat,Cibinong,Cibinong,145
+F095,Cibinong_20261021_1530_Langit.jpg,Cibinong_20261021_1530_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,132,Tidak Sehat,Cibinong,Cibinong,132
+F096,Cibinong_20261026_1033_Langit.jpg,Cibinong_20261026_1033_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,120,Tidak Sehat,Cibinong,Cibinong,120
+F097,Cibinong_20261026_1533_Langit.jpg,Cibinong_20261026_1533_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,110,Tidak Sehat,Cibinong,Cibinong,110
+F098,Cibinong_20261027_1053_Langit.jpg,Cibinong_20261027_1053_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,144,Tidak Sehat,Cibinong,Cibinong,144
+F099,Cibinong_20261027_1247_Langit.jpg,Cibinong_20261027_1247_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,124,Tidak Sehat,Cibinong,Cibinong,124
+F100,Cibinong_20261027_1514_Langit.jpg,Cibinong_20261027_1514_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,109,Tidak Sehat,Cibinong,Cibinong,109
+F101,Cibinong_20261028_1050_Langit.jpg,Cibinong_20261028_1050_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,127,Tidak Sehat,Cibinong,Cibinong,127
+F102,Cibinong_20261028_1226_Langit.jpg,Cibinong_20261028_1226_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,126,Tidak Sehat,Cibinong,Cibinong,126
+F103,Cibinong_20261028_1529_Langit.jpg,Cibinong_20261028_1529_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,119,Tidak Sehat,Cibinong,Cibinong,119
+F104,Cibinong_20261029_1057_Langit.jpg,Cibinong_20261029_1057_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,172,Sangat Tidak Sehat,Cibinong,Cibinong,172
+F105,Cibinong_20261029_1205_Langit.jpg,Cibinong_20261029_1205_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,145,Tidak Sehat,Cibinong,Cibinong,145
+F106,Cibinong_20261029_1538_Langit.jpg,Cibinong_20261029_1538_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,136,Tidak Sehat,Cibinong,Cibinong,136
+F108,Cibinong_20261102_1242_Langit.jpg,Cibinong_20261102_1242_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,104,Tidak Sehat,Cibinong,Cibinong,104
+F109,Cibinong_20261102_1522_Langit.jpg,Cibinong_20261102_1522_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,104,Tidak Sehat,Cibinong,Cibinong,104
+F110,Cibinong_20261103_1044_Langit.jpg,Cibinong_20261103_1044_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,136,Tidak Sehat,Cibinong,Cibinong,136
+F111,Cibinong_20261103_1226_Langit.jpg,Cibinong_20261103_1226_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,126,Tidak Sehat,Cibinong,Cibinong,126
+F112,Cibinong_20261103_1523_Langit.jpg,Cibinong_20261103_1523_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,105,Tidak Sehat,Cibinong,Cibinong,105
+F113,Cibinong_20261104_1240_Langit.jpg,Cibinong_20261104_1240_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,133,Tidak Sehat,Cibinong,Cibinong,133
+F114,Cibinong_20261104_1536_Langit.jpg,Cibinong_20261104_1536_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,117,Tidak Sehat,Cibinong,Cibinong,117
+F115,Cibinong_20261105_1051_Langit.jpg,Cibinong_20261105_1051_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,130,Tidak Sehat,Cibinong,Cibinong,130
+F116,Cibinong_20261105_1242_Langit.jpg,Cibinong_20261105_1242_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,126,Tidak Sehat,Cibinong,Cibinong,126
+F117,Cibinong_20261105_1530_Langit.jpg,Cibinong_20261105_1530_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,111,Tidak Sehat,Cibinong,Cibinong,111
+F118,Cibinong_20261109_1007_Langit.jpg,Cibinong_20261109_1007_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,131,Tidak Sehat,Cibinong,Cibinong,131
+F119,Cibinong_20261110_1220_Langit.jpg,Cibinong_20261110_1220_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,118,Tidak Sehat,Cibinong,Cibinong,118
+F120,Cibinong_20261110_1519_Langit.jpg,Cibinong_20261110_1519_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,108,Tidak Sehat,Cibinong,Cibinong,108
+F121,Cibinong_20261111_1037_Langit.jpg,Cibinong_20261111_1037_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,114,Tidak Sehat,Cibinong,Cibinong,114
+F122,Cibinong_20261111_1231_Langit.jpg,Cibinong_20261111_1231_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,109,Tidak Sehat,Cibinong,Cibinong,109
+F123,Cibinong_20261111_1533_Langit.jpg,Cibinong_20261111_1533_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,103,Tidak Sehat,Cibinong,Cibinong,103
+F124,Cibinong_20261112_1038_Langit.jpg,Cibinong_20261112_1038_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,125,Tidak Sehat,Cibinong,Cibinong,125
+F125,Cibinong_20261112_1524_Langit.jpg,Cibinong_20261112_1524_AQI.jpg,Cibinong,Sesuai,"-6.4830149, 106.8328065",Samsung A52 5G,107,Tidak Sehat,Cibinong,Cibinong,107
+F126,Cihuni_20260814_1500_Langit.jpg,Cihuni_20260814_1500_AQI.jpg,Cihuni,Tidak Sesuai,"-6.265002, 106.630947",Samsung S23 FE,133,Tidak Sehat,Cihuni,Cihuni,133
+F127,CileungsiKidul_20261024_1559_Langit.jpg,CileungsiKidul_20261024_1559_AQI.jpg,Cileungsi Kidul,Tidak Sesuai,"-6.410045, 106.975701",Xiaomi Redmi 10,118,Tidak Sehat,Cileungsi Kidul,Cileungsi,118
+F128,Cileungsi_20260811_1228_Langit.jpg,Cileungsi_20260811_1228_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,135,Tidak Sehat,Cileungsi,Cileungsi,135
+F129,Cileungsi_20260811_1505_Langit.jpg,Cileungsi_20260811_1505_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,142,Tidak Sehat,Cileungsi,Cileungsi,142
+F130,Cileungsi_20260812_1026_Langit.jpg,Cileungsi_20260812_1026_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,133,Tidak Sehat,Cileungsi,Cileungsi,133
+F131,Cileungsi_20260812_1254_Langit.jpg,Cileungsi_20260812_1254_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,137,Tidak Sehat,Cileungsi,Cileungsi,137
+F132,Cileungsi_20260812_1534_Langit.jpg,Cileungsi_20260812_1534_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,139,Tidak Sehat,Cileungsi,Cileungsi,139
+F133,Cileungsi_20260813_1020_Langit.jpg,Cileungsi_20260813_1020_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,133,Tidak Sehat,Cileungsi,Cileungsi,133
+F134,Cileungsi_20260813_1228_Langit.jpg,Cileungsi_20260813_1228_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,138,Tidak Sehat,Cileungsi,Cileungsi,138
+F135,Cileungsi_20260813_1517_Langit.jpg,Cileungsi_20260813_1517_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,135,Tidak Sehat,Cileungsi,Cileungsi,135
+F136,Cileungsi_20260815_1050_Langit.jpg,Cileungsi_20260815_1050_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,136,Tidak Sehat,Cileungsi,Cileungsi,136
+F137,Cileungsi_20260815_1546_Langit.jpg,Cileungsi_20260815_1546_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,133,Tidak Sehat,Cileungsi,Cileungsi,133
+F138,Cileungsi_20260816_1022_Langit.jpg,Cileungsi_20260816_1022_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,148,Tidak Sehat,Cileungsi,Cileungsi,148
+F139,Cileungsi_20260816_1233_Langit.jpg,Cileungsi_20260816_1233_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,164,Sangat Tidak Sehat,Cileungsi,Cileungsi,164
+F140,Cileungsi_20260816_1557_Langit.jpg,Cileungsi_20260816_1557_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,144,Tidak Sehat,Cileungsi,Cileungsi,144
+F141,Cileungsi_20260817_1025_Langit.jpg,Cileungsi_20260817_1025_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,135,Tidak Sehat,Cileungsi,Cileungsi,135
+F142,Cileungsi_20260817_1242_Langit.jpg,Cileungsi_20260817_1242_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,135,Tidak Sehat,Cileungsi,Cileungsi,135
+F143,Cileungsi_20260817_1549_Langit.jpg,Cileungsi_20260817_1549_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,121,Tidak Sehat,Cileungsi,Cileungsi,121
+F144,Cileungsi_20260818_1044_Langit.jpg,Cileungsi_20260818_1044_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,119,Tidak Sehat,Cileungsi,Cileungsi,119
+F145,Cileungsi_20260818_1255_Langit.jpg,Cileungsi_20260818_1255_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,115,Tidak Sehat,Cileungsi,Cileungsi,115
+F146,Cileungsi_20260818_1548_Langit.jpg,Cileungsi_20260818_1548_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,120,Tidak Sehat,Cileungsi,Cileungsi,120
+F147,Cileungsi_20260819_1048_Langit.jpg,Cileungsi_20260819_1048_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,118,Tidak Sehat,Cileungsi,Cileungsi,118
+F148,Cileungsi_20260819_1243_Langit.jpg,Cileungsi_20260819_1243_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,120,Tidak Sehat,Cileungsi,Cileungsi,120
+F149,Cileungsi_20260819_1532_Langit.jpg,Cileungsi_20260819_1532_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,117,Tidak Sehat,Cileungsi,Cileungsi,117
+F150,Cileungsi_20260820_1036_Langit.jpg,Cileungsi_20260820_1036_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,135,Tidak Sehat,Cileungsi,Cileungsi,135
+F151,Cileungsi_20260820_1251_Langit.jpg,Cileungsi_20260820_1251_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,133,Tidak Sehat,Cileungsi,Cileungsi,133
+F152,Cileungsi_20260820_1501_Langit.jpg,Cileungsi_20260820_1501_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,125,Tidak Sehat,Cileungsi,Cileungsi,125
+F153,Cileungsi_20260821_1038_Langit.jpg,Cileungsi_20260821_1038_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,154,Sangat Tidak Sehat,Cileungsi,Cileungsi,154
+F154,Cileungsi_20260821_1207_Langit.jpg,Cileungsi_20260821_1207_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,150,Sangat Tidak Sehat,Cileungsi,Cileungsi,150
+F155,Cileungsi_20260826_1537_Langit.jpg,Cileungsi_20260826_1537_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,134,Tidak Sehat,Cileungsi,Cileungsi,134
+F156,Cileungsi_20260827_1041_Langit.jpg,Cileungsi_20260827_1041_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,129,Tidak Sehat,Cileungsi,Cileungsi,129
+F157,Cileungsi_20260827_1251_Langit.jpg,Cileungsi_20260827_1251_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,142,Tidak Sehat,Cileungsi,Cileungsi,142
+F158,Cileungsi_20260827_1549_Langit.jpg,Cileungsi_20260827_1549_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,129,Tidak Sehat,Cileungsi,Cileungsi,129
+F159,Cileungsi_20260828_1036_Langit.jpg,Cileungsi_20260828_1036_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,153,Sangat Tidak Sehat,Cileungsi,Cileungsi,153
+F160,Cileungsi_20260828_1559_Langit.jpg,CIleungsi_20260828_1559_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,124,Tidak Sehat,Cileungsi,Cileungsi,124
+F161,Cileungsi_20260829_1016_Langit.jpg,Cileungsi_20260829_1016_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,150,Sangat Tidak Sehat,Cileungsi,Cileungsi,150
+F162,Cileungsi_20260829_1229_Langit.jpg,Cileungsi_20260829_1229_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,136,Tidak Sehat,Cileungsi,Cileungsi,136
+F163,Cileungsi_20260829_1538_Langit.jpg,Cileungsi_20260829_1538_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,133,Tidak Sehat,Cileungsi,Cileungsi,133
+F164,Cileungsi_20260830_1036_Langit.jpg,Cileungsi_20260830_1036_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,157,Sangat Tidak Sehat,Cileungsi,Cileungsi,157
+F165,Cileungsi_20260830_1223_Langit.jpg,Cileungsi_20260830_1223_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,142,Tidak Sehat,Cileungsi,Cileungsi,142
+F166,Cileungsi_20260830_1528_Langit.jpg,Cileungsi_20260830_1528_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,138,Tidak Sehat,Cileungsi,Cileungsi,138
+F167,Cileungsi_20260831_1049_Langit.jpg,CIleungsi_20260831_1049_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,131,Tidak Sehat,Cileungsi,Cileungsi,131
+F168,Cileungsi_20260831_1239_Langit.jpg,Cileungsi_20260831_1239_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,140,Tidak Sehat,Cileungsi,Cileungsi,140
+F169,Cileungsi_20260831_1525_Langit.jpg,Cileungsi_20260831_1525_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,135,Tidak Sehat,Cileungsi,Cileungsi,135
+F170,Cileungsi_20260901_1049_Langit.jpg,Cileungsi_20260901_1049_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,133,Tidak Sehat,Cileungsi,Cileungsi,133
+F171,Cileungsi_20260901_1226_Langit.jpg,Cileungsi_20260901_1226_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,130,Tidak Sehat,Cileungsi,Cileungsi,130
+F172,Cileungsi_20260901_1530_Langit.jpg,Cileungsi_20260901_1530_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,119,Tidak Sehat,Cileungsi,Cileungsi,119
+F173,Cileungsi_20260902_1054_Langit.jpg,CIleungsi_20260902_1054_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,128,Tidak Sehat,Cileungsi,Cileungsi,128
+F174,Cileungsi_20260902_1253_Langit.jpg,Cileungsi_20260902_1253_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,128,Tidak Sehat,Cileungsi,Cileungsi,128
+F175,Cileungsi_20260902_1556_Langit.jpg,Cileungsi_20260902_1556_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,124,Tidak Sehat,Cileungsi,Cileungsi,124
+F176,Cileungsi_20260903_1038_Langit.jpg,Cileungsi_20260903_1038_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,145,Tidak Sehat,Cileungsi,Cileungsi,145
+F177,Cileungsi_20260903_1259_Langit.jpg,Cileungsi_20260903_1259_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,144,Tidak Sehat,Cileungsi,Cileungsi,144
+F178,Cileungsi_20260903_1529_Langit.jpg,Cileungsi_20260903_1529_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,156,Sangat Tidak Sehat,Cileungsi,Cileungsi,156
+F179,Cileungsi_20260904_1023_langit.jpg,Cileungsi_20260904_1023_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,159,Sangat Tidak Sehat,Cileungsi,Cileungsi,159
+F180,Cileungsi_20260904_1226_Langit.jpg,Cileungsi_20260904_1226_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,153,Sangat Tidak Sehat,Cileungsi,Cileungsi,153
+F181,Cileungsi_20260904_1522_Langit.jpg,Cileungsi_20260904_1522_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,149,Tidak Sehat,Cileungsi,Cileungsi,149
+F182,Cileungsi_20260905_1045_Langit.jpg,Cileungsi_20260905_1045_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,139,Tidak Sehat,Cileungsi,Cileungsi,139
+F183,Cileungsi_20260905_1256_Langit.jpg,Cileungsi_20260905_1256_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,136,Tidak Sehat,Cileungsi,Cileungsi,136
+F184,Cileungsi_20260905_1529_Langit.jpg,Cileungsi_20260905_1529_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,124,Tidak Sehat,Cileungsi,Cileungsi,124
+F185,Cileungsi_20260907_1043_Langit.jpg,Cileungsi_20260907_1043_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,140,Tidak Sehat,Cileungsi,Cileungsi,140
+F186,Cileungsi_20260907_1228_Langit.jpg,Cileungsi_20260907_1228_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,132,Tidak Sehat,Cileungsi,Cileungsi,132
+F187,Cileungsi_20260907_1537_Langit.jpg,Cileungsi_20260907_1537_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,109,Tidak Sehat,Cileungsi,Cileungsi,109
+F188,Cileungsi_20260908_1043_Langit.jpg,Cileungsi_20260908_1043_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,147,Tidak Sehat,Cileungsi,Cileungsi,147
+F189,CIleungsi_20260908_1253_Langit.jpg,Cileungsi_20260908_1253_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,133,Tidak Sehat,Cileungsi,Cileungsi,133
+F190,Cileungsi_20260909_1036_Langit.jpg,Cileungsi_20260909_1036_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,126,Tidak Sehat,Cileungsi,Cileungsi,126
+F191,Cileungsi_20260910_1538_Langit.jpg,Cileungsi_20260910_1538_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,159,Sangat Tidak Sehat,Cileungsi,Cileungsi,159
+F192,Cileungsi_20260911_1019_Langit.jpg,Cileungsi_20260911_1019_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,157,Sangat Tidak Sehat,Cileungsi,Cileungsi,157
+F193,Cileungsi_20260911_1208_Langit.jpg,Cileungsi_20260911_1208_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,177,Sangat Tidak Sehat,Cileungsi,Cileungsi,177
+F194,Cileungsi_20260911_1558_Langit.jpg,Cileungsi_20260911_1558_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,180,Sangat Tidak Sehat,Cileungsi,Cileungsi,180
+F195,Cileungsi_20260912_1050_Langit.jpg,Cileungsi_20260912_1050_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,126,Tidak Sehat,Cileungsi,Cileungsi,126
+F197,Cileungsi_20260912_1536_Langit.jpg,Cileungsi_20260912_1536_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,126,Tidak Sehat,Cileungsi,Cileungsi,126
+F198,Cileungsi_20260913_1046_Langit.jpg,Cileungsi_20260913_1046_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,127,Tidak Sehat,Cileungsi,Cileungsi,127
+F199,Cileungsi_20260913_1256_Langit.jpg,Cileungsi_20260913_1256_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,108,Tidak Sehat,Cileungsi,Cileungsi,108
+F200,Cileungsi_20260913_1543_Langit.jpg,Cileungsi_20260913_1543_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,115,Tidak Sehat,Cileungsi,Cileungsi,115
+F201,Cileungsi_20260914_1054_Langit.jpg,Cileungsi_20260914_1054_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,121,Tidak Sehat,Cileungsi,Cileungsi,121
+F202,Cileungsi_20260914_1541_Langit.jpg,Cileungsi_20260914_1541_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,141,Tidak Sehat,Cileungsi,Cileungsi,141
+F203,Cileungsi_20260915_1049_Langit.jpg,Cileungsi_20260915_1049_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,129,Tidak Sehat,Cileungsi,Cileungsi,129
+F204,Cileungsi_20260915_1217_Langit.jpg,Cileungsi_20260915_1217_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,144,Tidak Sehat,Cileungsi,Cileungsi,144
+F205,Cileungsi_20260915_1557_Langit.jpg,Cileungsi_20260915_1557_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,124,Tidak Sehat,Cileungsi,Cileungsi,124
+F206,Cileungsi_20260916_1033_Langit.jpg,Cileungsi_20260916_1033_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,124,Tidak Sehat,Cileungsi,Cileungsi,124
+F207,Cileungsi_20260916_1240_Langit.jpg,Cileungsi_20260916_1240_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,108,Tidak Sehat,Cileungsi,Cileungsi,108
+F208,Cileungsi_20260916_1513_Langit.jpg,Cileungsi_20260916_1513_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,103,Tidak Sehat,Cileungsi,Cileungsi,103
+F209,Cileungsi_20260917_1002_Langit.jpg,Cileungsi_20260917_1002_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,142,Tidak Sehat,Cileungsi,Cileungsi,142
+F210,Cileungsi_20260918_1048_Langit.jpg,Cileungsi_20260918_1048_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,116,Tidak Sehat,Cileungsi,Cileungsi,116
+F211,Cileungsi_20260918_1246_Langit.jpg,Cileungsi_20260918_1246_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,115,Tidak Sehat,Cileungsi,Cileungsi,115
+F212,Cileungsi_20260918_1551_Langit.jpg,Cileungsi_20260918_1551_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,106,Tidak Sehat,Cileungsi,Cileungsi,106
+F213,Cileungsi_20260919_1033_Langit.jpg,Cileungsi_20260919_1033_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,133,Tidak Sehat,Cileungsi,Cileungsi,133
+F214,Cileungsi_20260919_1254_Langit.jpg,Cileungsi_20260919_1254_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,120,Tidak Sehat,Cileungsi,Cileungsi,120
+F215,Cileungsi_20260919_1532_Langit.jpg,Cileungsi_20260919_1532_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,123,Tidak Sehat,Cileungsi,Cileungsi,123
+F216,Cileungsi_20260920_1043_Langit.jpg,Cileungsi_20260920_1043_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,155,Sangat Tidak Sehat,Cileungsi,Cileungsi,155
+F217,Cileungsi_20260920_1249_Langit.jpg,Cileungsi_20260920_1249_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,152,Sangat Tidak Sehat,Cileungsi,Cileungsi,152
+F218,Cileungsi_20260920_1525_Langit.jpg,Cileungsi_20260920_1525_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,145,Tidak Sehat,Cileungsi,Cileungsi,145
+F219,Cileungsi_20260921_1028_Langit.jpg,Cileungsi_20260921_1028_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,137,Tidak Sehat,Cileungsi,Cileungsi,137
+F220,Cileungsi_20260921_1253_Langit.jpg,Cileungsi_20260921_1253_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,133,Tidak Sehat,Cileungsi,Cileungsi,133
+F221,Cileungsi_20260922_1031_Langit.jpg,Cileungsi_20260922_1031_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,154,Sangat Tidak Sehat,Cileungsi,Cileungsi,154
+F222,Cileungsi_20260922_1244_Langit.jpg,Cileungsi_20260922_1244_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,127,Tidak Sehat,Cileungsi,Cileungsi,127
+F223,Cileungsi_20260922_1536_Langit.jpg,Cileungsi_20260922_1536_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,127,Tidak Sehat,Cileungsi,Cileungsi,127
+F224,Cileungsi_20260923_1547_Langit.jpg,Cileungsi_20260923_1547_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,139,Tidak Sehat,Cileungsi,Cileungsi,139
+F225,Cileungsi_20260924_1012_Langit.jpg,Cileungsi_20260924_1012_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,154,Sangat Tidak Sehat,Cileungsi,Cileungsi,154
+F226,Cileungsi_20260924_1237_Langit.jpg,Cileungsi_20260924_1237_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,127,Tidak Sehat,Cileungsi,Cileungsi,127
+F227,Cileungsi_20260924_1525_Langit.jpg,Cileungsi_20260924_1525_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,120,Tidak Sehat,Cileungsi,Cileungsi,120
+F228,Cileungsi_20260925_1004_Langit.jpg,Cileungsi_20260925_1004_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,152,Sangat Tidak Sehat,Cileungsi,Cileungsi,152
+F229,Cileungsi_20260925_1209_Langit.jpg,Cileungsi_20260925_1209_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,141,Tidak Sehat,Cileungsi,Cileungsi,141
+F230,Cileungsi_20260925_1508_Langit.jpg,Cileungsi_20260925_1508_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,142,Tidak Sehat,Cileungsi,Cileungsi,142
+F231,Cileungsi_20260926_1025_Langit.jpg,Cileungsi_20260926_1025_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,193,Sangat Tidak Sehat,Cileungsi,Cileungsi,193
+F232,Cileungsi_20260926_1235_Langit.jpg,Cileungsi_20260926_1235_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,206,Sangat Tidak Sehat,Cileungsi,Cileungsi,206
+F233,Cileungsi_20260927_1046_Langit.jpg,Cileungsi_20260927_1046_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,177,Sangat Tidak Sehat,Cileungsi,Cileungsi,177
+F234,Cileungsi_20260928_1010_Langit.jpg,Cileungsi_20260928_1010_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,179,Sangat Tidak Sehat,Cileungsi,Cileungsi,179
+F235,Cileungsi_20260928_1202_Langit.jpg,Cileungsi_20260928_1202_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,179,Sangat Tidak Sehat,Cileungsi,Cileungsi,179
+F236,Cileungsi_20260928_1543_Langit.jpg,Cileungsi_20260928_1543_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,158,Sangat Tidak Sehat,Cileungsi,Cileungsi,158
+F237,Cileungsi_20260929_1012_Langit.jpg,Cileungsi_20260929_1012_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,124,Tidak Sehat,Cileungsi,Cileungsi,124
+F238,Cileungsi_20260929_1215_Langit.jpg,Cileungsi_20260929_1215_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,112,Tidak Sehat,Cileungsi,Cileungsi,112
+F239,Cileungsi_20260929_1549_Langit.jpg,Cileungsi_20260929_1549_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,139,Tidak Sehat,Cileungsi,Cileungsi,139
+F240,Cileungsi_20260930_1052_Langit.jpg,Cileungsi_20260930_1052_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,113,Tidak Sehat,Cileungsi,Cileungsi,113
+F241,Cileungsi_20260930_1227_Langit.jpg,Cileungsi_20260930_1227_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,91,Buruk,Cileungsi,Cileungsi,91
+F242,Cileungsi_20260930_1513_Langit.jpg,Cileungsi_20260930_1513_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,77,Buruk,Cileungsi,Cileungsi,77
+F243,Cileungsi_20261001_1019_Langit.jpg,Cileungsi_20261001_1019_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,162,Sangat Tidak Sehat,Cileungsi,Cileungsi,162
+F244,Cileungsi_20261001_1221_Langit.jpg,Cileungsi_20261001_1221_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,141,Tidak Sehat,Cileungsi,Cileungsi,141
+F245,Cileungsi_20261001_1521_Langit.jpg,Cileungsi_20261001_1521_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,145,Tidak Sehat,Cileungsi,Cileungsi,145
+F246,Cileungsi_20261002_1017_Langit.jpg,Cileungsi_20261002_1017_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,179,Sangat Tidak Sehat,Cileungsi,Cileungsi,179
+F247,Cileungsi_20261002_1243_Langit.jpg,Cileungsi_20261002_1243_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,165,Sangat Tidak Sehat,Cileungsi,Cileungsi,165
+F248,Cileungsi_20261002_1520_Langit.jpg,Cileungsi_20261002_1520_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,149,Tidak Sehat,Cileungsi,Cileungsi,149
+F249,Cileungsi_20261003_1048_Langit.jpg,Cileungsi_20261003_1048_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,139,Tidak Sehat,Cileungsi,Cileungsi,139
+F250,Cileungsi_20261005_1046_Langit.jpg,Cileungsi_20261005_1046_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,121,Tidak Sehat,Cileungsi,Cileungsi,121
+F251,Cileungsi_20261006_1022_Langit.jpg,Cileungsi_20261006_1022_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,137,Tidak Sehat,Cileungsi,Cileungsi,137
+F252,Cileungsi_20261006_1223_Langit.jpg,Cileungsi_20261006_1223_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,143,Tidak Sehat,Cileungsi,Cileungsi,143
+F253,Cileungsi_20261006_1523_Langit.jpg,Cileungsi_20261006_1523_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,138,Tidak Sehat,Cileungsi,Cileungsi,138
+F254,Cileungsi_20261007_1015_Langit.jpg,Cileungsi_20261007_1015_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,146,Tidak Sehat,Cileungsi,Cileungsi,146
+F255,Cileungsi_20261007_1240_Langit.jpg,Cileungsi_20261007_1240_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,128,Tidak Sehat,Cileungsi,Cileungsi,128
+F256,Cileungsi_20261008_1051_Langit.jpg,Cileungsi_20261008_1051_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,145,Tidak Sehat,Cileungsi,Cileungsi,145
+F257,Cileungsi_20261008_1231_Langit.jpg,Cileungsi_20261008_1231_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,133,Tidak Sehat,Cileungsi,Cileungsi,133
+F258,Cileungsi_20261008_1513_Langit.jpg,Cileungsi_20261008_1513_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,146,Tidak Sehat,Cileungsi,Cileungsi,146
+F259,Cileungsi_20261009_1025_Langit.jpg,Cileungsi_20261009_1025_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,116,Tidak Sehat,Cileungsi,Cileungsi,116
+F260,Cileungsi_20261009_1240_Langit.jpg,Cileungsi_20261009_1240_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,129,Tidak Sehat,Cileungsi,Cileungsi,129
+F261,Cileungsi_20261009_1507_Langit.jpg,Cileungsi_20261009_1507_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,133,Tidak Sehat,Cileungsi,Cileungsi,133
+F262,Cileungsi_20261010_1037_Langit.jpg,Cileungsi_20261010_1037_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,134,Tidak Sehat,Cileungsi,Cileungsi,134
+F263,Cileungsi_20261010_1229_Langit.jpg,Cileungsi_20261010_1229_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,106,Tidak Sehat,Cileungsi,Cileungsi,106
+F264,Cileungsi_20261010_1514_Langit.jpg,Cileungsi_20261010_1514_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,149,Tidak Sehat,Cileungsi,Cileungsi,149
+F265,Cileungsi_20261011_1235_Langit.jpg,Cileungsi_20261011_1235_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,173,Sangat Tidak Sehat,Cileungsi,Cileungsi,173
+F266,Cileungsi_20261011_1527_Langit.jpg,Cileungsi_20261011_1527_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,161,Sangat Tidak Sehat,Cileungsi,Cileungsi,161
+F267,Cileungsi_20261012_1043_Langit.jpg,Cileungsi_20261012_1043_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,145,Tidak Sehat,Cileungsi,Cileungsi,145
+F268,Cileungsi_20261012_1251_Langit.jpg,Cileungsi_20261012_1251_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,128,Tidak Sehat,Cileungsi,Cileungsi,128
+F269,Cileungsi_20261012_1523_Langit.jpg,Cileungsi_20261012_1523_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,137,Tidak Sehat,Cileungsi,Cileungsi,137
+F270,Cileungsi_20261013_1035_Langit.jpg,Cileungsi_20261013_1035_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,159,Sangat Tidak Sehat,Cileungsi,Cileungsi,159
+F271,Cileungsi_20261013_1203_Langit.jpg,Cileungsi_20261013_1203_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,169,Sangat Tidak Sehat,Cileungsi,Cileungsi,169
+F272,Cileungsi_20261013_1501_Langit.jpg,Cileungsi_20261013_1501_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,167,Sangat Tidak Sehat,Cileungsi,Cileungsi,167
+F273,Cileungsi_20261014_1030_Langit.jpg,Cileungsi_20261014_1030_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,148,Tidak Sehat,Cileungsi,Cileungsi,148
+F274,Cileungsi_20261014_1239_Langit.jpg,Cileungsi_20261014_1239_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,145,Tidak Sehat,Cileungsi,Cileungsi,145
+F275,Cileungsi_20261014_1534_Langit.jpg,Cileungsi_20261014_1534_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,159,Sangat Tidak Sehat,Cileungsi,Cileungsi,159
+F276,Cileungsi_20261015_1030_Langit.jpg,Cileungsi_20261015_1030_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,193,Sangat Tidak Sehat,Cileungsi,Cileungsi,193
+F277,Cileungsi_20261015_1232_Langit.jpg,Cileungsi_20261015_1232_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,170,Sangat Tidak Sehat,Cileungsi,Cileungsi,170
+F278,Cileungsi_20261015_1509_Langit.jpg,Cileungsi_20261015_1509_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,191,Sangat Tidak Sehat,Cileungsi,Cileungsi,191
+F279,Cileungsi_20261016_1025_Langit.jpg,Cileungsi_20261016_1025_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,171,Sangat Tidak Sehat,Cileungsi,Cileungsi,171
+F280,Cileungsi_20261016_1227_Langit.jpg,Cileungsi_20261016_1227_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,170,Sangat Tidak Sehat,Cileungsi,Cileungsi,170
+F281,Cileungsi_20261016_1540_Langit.jpg,Cileungsi_20261016_1540_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,147,Tidak Sehat,Cileungsi,Cileungsi,147
+F282,Cileungsi_20261017_1034_Langit.jpg,Cileungsi_20261017_1034_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,122,Tidak Sehat,Cileungsi,Cileungsi,122
+F283,Cileungsi_20261017_1249_Langit.jpg,Cileungsi_20261017_1249_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,111,Tidak Sehat,Cileungsi,Cileungsi,111
+F284,Cileungsi_20261017_1551_Langit.jpg,Cileungsi_20261017_1551_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,120,Tidak Sehat,Cileungsi,Cileungsi,120
+F285,Cileungsi_20261018_1016_Langit.jpg,Cileungsi_20261018_1016_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,131,Tidak Sehat,Cileungsi,Cileungsi,131
+F286,Cileungsi_20261018_1240_Langit.jpg,Cileungsi_20261018_1240_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,122,Tidak Sehat,Cileungsi,Cileungsi,122
+F287,Cileungsi_20261018_1506_Langit.jpg,Cileungsi_20261018_1506_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,124,Tidak Sehat,Cileungsi,Cileungsi,124
+F288,Cileungsi_20261019_1007_Langit.jpg,Cileungsi_20261019_1007_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,133,Tidak Sehat,Cileungsi,Cileungsi,133
+F289,Cileungsi_20261019_1231_Langit.jpg,Cileungsi_20261019_1231_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,132,Tidak Sehat,Cileungsi,Cileungsi,132
+F290,Cileungsi_20261019_1539_Langit.jpg,Cileungsi_20261019_1539_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,133,Tidak Sehat,Cileungsi,Cileungsi,133
+F291,Cileungsi_20261020_1017_Langit.jpg,Cileungsi_20261020_1017_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,155,Sangat Tidak Sehat,Cileungsi,Cileungsi,155
+F292,Cileungsi_20261020_1210_Langit.jpg,Cileungsi_20261020_1210_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,168,Sangat Tidak Sehat,Cileungsi,Cileungsi,168
+F293,Cileungsi_20261020_1532_Langit.jpg,Cileungsi_20261020_1532_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,157,Sangat Tidak Sehat,Cileungsi,Cileungsi,157
+F294,Cileungsi_20261021_1014_Langit.jpg,Cileungsi_20261021_1014_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,180,Sangat Tidak Sehat,Cileungsi,Cileungsi,180
+F295,Cileungsi_20261021_1300_Langit.jpg,Cileungsi_20261021_1300_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,140,Tidak Sehat,Cileungsi,Cileungsi,140
+F296,Cileungsi_20261021_1516_Langit.jpg,Cileungsi_20261021_1516_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,141,Tidak Sehat,Cileungsi,Cileungsi,141
+F297,Cileungsi_20261022_1022_Langit.jpg,Cileungsi_20261022_1022_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,133,Tidak Sehat,Cileungsi,Cileungsi,133
+F298,Cileungsi_20261022_1213_Langit.jpg,Cileungsi_20261022_1213_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,132,Tidak Sehat,Cileungsi,Cileungsi,132
+F299,Cileungsi_20261022_1524_Langit.jpg,Cileungsi_20261022_1524_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,123,Tidak Sehat,Cileungsi,Cileungsi,123
+F300,Cileungsi_20261023_1014_Langit.jpg,Cileungsi_20261023_1014_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,123,Tidak Sehat,Cileungsi,Cileungsi,123
+F301,Cileungsi_20261023_1221_Langit.jpg,Cileungsi_20261023_1221_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,106,Tidak Sehat,Cileungsi,Cileungsi,106
+F302,Cileungsi_20261023_1503_Langit.jpg,Cileungsi_20261023_1503_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,116,Tidak Sehat,Cileungsi,Cileungsi,116
+F303,Cileungsi_20261024_1021_Langit.jpg,Cileungsi_20261024_1021_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,108,Tidak Sehat,Cileungsi,Cileungsi,108
+F304,Cileungsi_20261024_1213_Langit.jpg,Cileungsi_20261024_1213_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,109,Tidak Sehat,Cileungsi,Cileungsi,109
+F305,Cileungsi_20261024_1522_Langit.jpg,Cileungsi_20261024_1522_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,117,Tidak Sehat,Cileungsi,Cileungsi,117
+F306,Cileungsi_20261025_1016_Langit.jpg,Cileungsi_20261025_1016_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,143,Tidak Sehat,Cileungsi,Cileungsi,143
+F307,Cileungsi_20261025_1209_Langit.jpg,Cileungsi_20261025_1209_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,135,Tidak Sehat,Cileungsi,Cileungsi,135
+F308,Cileungsi_20261025_1533_Langit.jpg,Cileungsi_20261025_1533_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,130,Tidak Sehat,Cileungsi,Cileungsi,130
+F309,Cileungsi_20261026_1024_Langit.jpg,Cileungsi_20261026_1024_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,126,Tidak Sehat,Cileungsi,Cileungsi,126
+F310,Cileungsi_20261026_1227_Langit.jpg,Cileungsi_20261026_1227_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,118,Tidak Sehat,Cileungsi,Cileungsi,118
+F311,Cileungsi_20261026_1537_Langit.jpg,Cileungsi_20261026_1537_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,121,Tidak Sehat,Cileungsi,Cileungsi,121
+F312,Cileungsi_20261027_1018_Langit.jpg,Cileungsi_20261027_1018_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,163,Sangat Tidak Sehat,Cileungsi,Cileungsi,163
+F313,Cileungsi_20261027_1206_Langit.jpg,Cileungsi_20261027_1206_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,136,Tidak Sehat,Cileungsi,Cileungsi,136
+F314,Cileungsi_20261027_1530_Langit.jpg,Cileungsi_20261027_1530_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,117,Tidak Sehat,Cileungsi,Cileungsi,117
+F315,Cileungsi_20261028_1002_Langit.jpg,Cileungsi_20261028_1002_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,142,Tidak Sehat,Cileungsi,Cileungsi,142
+F316,Cileungsi_20261028_1202_Langit.jpg,Cileungsi_20261028_1202_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,137,Tidak Sehat,Cileungsi,Cileungsi,137
+F317,Cileungsi_20261029_1046_Langit.jpg,Cileungsi_20261029_1046_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,179,Sangat Tidak Sehat,Cileungsi,Cileungsi,179
+F318,Cileungsi_20261029_1249_Langit.jpg,Cileungsi_20261029_1249_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,145,Tidak Sehat,Cileungsi,Cileungsi,145
+F319,Cileungsi_20261029_1506_Langit.jpg,Cileungsi_20261029_1506_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,139,Tidak Sehat,Cileungsi,Cileungsi,139
+F320,Cileungsi_20261030_1010_Langit.jpg,Cileungsi_20261030_1010_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,177,Sangat Tidak Sehat,Cileungsi,Cileungsi,177
+F321,Cileungsi_20261030_1225_Langit.jpg,Cileungsi_20261030_1225_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,158,Sangat Tidak Sehat,Cileungsi,Cileungsi,158
+F322,Cileungsi_20261031_1042_Langit.jpg,Cileungsi_20261031_1042_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,120,Tidak Sehat,Cileungsi,Cileungsi,120
+F323,Cileungsi_20261031_1220_Langit.jpg,Cileungsi_20261031_1220_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,118,Tidak Sehat,Cileungsi,Cileungsi,118
+F324,Cileungsi_20261031_1503_Langit.jpg,Cileungsi_20261031_1503_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,102,Sangat Tidak Sehat,Cileungsi,Cileungsi,102
+F325,Cileungsi_20261102_1042_Langit.jpg,Cileungsi_20261102_1042_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,119,Tidak Sehat,Cileungsi,Cileungsi,119
+F326,Cileungsi_20261102_1250_Langit.jpg,Cileungsi_20261102_1250_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,106,Tidak Sehat,Cileungsi,Cileungsi,106
+F327,Cileungsi_20261102_1508_Langit.jpg,Cileungsi_20261102_1508_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,106,Tidak Sehat,Cileungsi,Cileungsi,106
+F328,Cileungsi_20261103_1032_Langit.jpg,Cileungsi_20261103_1032_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,141,Tidak Sehat,Cileungsi,Cileungsi,141
+F329,Cileungsi_20261103_1216_Langit.jpg,Cileungsi_20261103_1216_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,132,Tidak Sehat,Cileungsi,Cileungsi,132
+F330,Cileungsi_20261103_1550_Langit.jpg,Cileungsi_20261103_1550_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,106,Tidak Sehat,Cileungsi,Cileungsi,106
+F331,Cileungsi_20261104_1047_Langit.jpg,Cileungsi_20261104_1047_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,133,Tidak Sehat,Cileungsi,Cileungsi,133
+F332,Cileungsi_20261105_1553_Langit.jpg,Cileungsi_20261105_1553_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,112,Tidak Sehat,Cileungsi,Cileungsi,112
+F333,Cileungsi_20261106_1023_Langit.jpg,Cileungsi_20261106_1023_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,139,Tidak Sehat,Cileungsi,Cileungsi,139
+F334,Cileungsi_20261106_1218_Langit.jpg,Cileungsi_20261106_1218_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,124,Tidak Sehat,Cileungsi,Cileungsi,124
+F335,Cileungsi_20261106_1527_Langit.jpg,Cileungsi_20261106_1527_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,116,Tidak Sehat,Cileungsi,Cileungsi,116
+F336,Cileungsi_20261107_1040_Langit.jpg,Cileungsi_20261107_1040_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,125,Tidak Sehat,Cileungsi,Cileungsi,125
+F337,Cileungsi_20261107_1248_Langit.jpg,Cileungsi_20261107_1248_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,113,Tidak Sehat,Cileungsi,Cileungsi,113
+F338,Cileungsi_20261108_1058_Langit.jpg,Cileungsi_20261108_1058_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,128,Tidak Sehat,Cileungsi,Cileungsi,128
+F339,Cileungsi_20261108_1224_Langit.jpg,Cileungsi_20261108_1224_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,124,Tidak Sehat,Cileungsi,Cileungsi,124
+F340,Cileungsi_20261108_1540_Langit.jpg,Cileungsi_20261108_1540_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,103,Tidak Sehat,Cileungsi,Cileungsi,103
+F341,Cileungsi_20261109_1034_Langit.jpg,Cileungsi_20261109_1034_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,125,Tidak Sehat,Cileungsi,Cileungsi,125
+F342,Cileungsi_20261109_1510_Langit.jpg,Cileungsi_20261109_1510_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,112,Tidak Sehat,Cileungsi,Cileungsi,112
+F343,Cileungsi_20261110_1037_Langit.jpg,Cileungsi_20261110_1037_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,128,Tidak Sehat,Cileungsi,Cileungsi,128
+F344,Cileungsi_20261110_1236_Langit.jpg,Cileungsi_20261110_1236_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,122,Tidak Sehat,Cileungsi,Cileungsi,122
+F345,Cileungsi_20261110_1508_Langit.jpg,Cileungsi_20261110_1508_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,112,Tidak Sehat,Cileungsi,Cileungsi,112
+F346,Cileungsi_20261111_1001_Langit.jpg,Cileungsi_20261111_1001_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,122,Tidak Sehat,Cileungsi,Cileungsi,122
+F347,Cileungsi_20261111_1227_Langit.jpg,Cileungsi_20261111_1227_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,119,Tidak Sehat,Cileungsi,Cileungsi,119
+F348,Cileungsi_20261111_1516_Langit.jpg,Cileungsi_20261111_1516_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,109,Tidak Sehat,Cileungsi,Cileungsi,109
+F349,Cileungsi_20261112_1009_Langit.jpg,Cileungsi_20261112_1009_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,132,Tidak Sehat,Cileungsi,Cileungsi,132
+F350,Cileungsi_20261112_1205_Langit.jpg,Cileungsi_20261112_1205_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,124,Tidak Sehat,Cileungsi,Cileungsi,124
+F351,Cileungsi_20261112_1524_Langit.jpg,Cileungsi_20261112_1524_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,109,Tidak Sehat,Cileungsi,Cileungsi,109
+F352,Cileungsi_20261113_1036_Langit.jpg,Cileungsi_20261113_1036_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,117,Tidak Sehat,Cileungsi,Cileungsi,117
+F353,Cileungsi_20261113_1250_Langit.jpg,Cileungsi_20261113_1250_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,114,Tidak Sehat,Cileungsi,Cileungsi,114
+F354,Cileungsi_20261113_1505_Langit.jpg,Cileungsi_20261113_1505_AQI.jpg,Cileungsi,Sesuai,"-6.3935311, 106.9577636",Samsung S23 FE,102,Tidak Sehat,Cileungsi,Cileungsi,102
+F355,Depok_20260909_1216_Langit.jpg,Depok_20260909_1216_AQI.jpg,Depok,Tidak Sesuai,"-6.396010, 106.824306",Samsung S23 FE,137,Tidak Sehat,Depok,Depok,137
+F356,DuriKepa_20260906_1252_Langit.jpg,DuriKepa_20260906_1252_AQI.jpg,DuriKepa,Tidak Sesuai,"-6.169152, 106.774241",Samsung S23 FE,120,Tidak Sehat,DuriKepa,DuriKepa,120
+F357,GunungPutri_20260811_1005_Langit.jpg,GunungPutri_20260811_1005_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,139,Tidak Sehat,GunungPutri,GunungPutri,139
+F358,GunungPutri_20260811_1234_Langit.jpg,GunungPutri_20260811_1234_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,134,Tidak Sehat,GunungPutri,GunungPutri,134
+F359,GunungPutri_20260811_1500_Langit.jpg,GunungPutri_20260811_1500_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,141,Tidak Sehat,GunungPutri,GunungPutri,141
+F360,GunungPutri_20260812_1537_Langit.jpg,GunungPutri_20260812_1537_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,136,Tidak Sehat,GunungPutri,GunungPutri,136
+F361,GunungPutri_20260813_1018_Langit.jpg,GunungPutri_20260813_1018_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,132,Tidak Sehat,GunungPutri,GunungPutri,132
+F362,GunungPutri_20260813_1223_Langit.jpg,GunungPutri_20260813_1223_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,140,Tidak Sehat,GunungPutri,GunungPutri,140
+F363,GunungPutri_20260814_1014_Langit.jpg,GunungPutri_20260814_1014_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,152,Sangat Tidak Sehat,GunungPutri,GunungPutri,152
+F364,GunungPutri_20260814_1542_Langit.jpg,GunungPutri_20260814_1542_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,133,Tidak Sehat,GunungPutri,GunungPutri,133
+F365,GunungPutri_20260815_1233_Langit.jpg,GunungPutri_20260815_1233_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,137,Tidak Sehat,GunungPutri,GunungPutri,137
+F366,GunungPutri_20260815_1518_Langit.jpg,GunungPutri_20260815_1518_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,137,Tidak Sehat,GunungPutri,GunungPutri,137
+F367,GunungPutri_20260816_1015_Langit.jpg,GunungPutri_20260816_1015_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,147,Tidak Sehat,GunungPutri,GunungPutri,147
+F368,GunungPutri_20260821_1044_Langit.jpg,GunungPutri_20260821_1044_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,149,Tidak Sehat,GunungPutri,GunungPutri,149
+F369,GunungPutri_20260821_1244_Langit.jpg,GunungPutri_20260821_1244_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,145,Tidak Sehat,GunungPutri,GunungPutri,145
+F370,GunungPutri_20260822_1242_Langit.jpg,GunungPutri_20260822_1242_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,149,Tidak Sehat,GunungPutri,GunungPutri,149
+F371,GunungPutri_20260822_1529_Langit.jpg,GunungPutri_20260822_1529_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,145,Tidak Sehat,GunungPutri,GunungPutri,145
+F372,GunungPutri_20260823_1230_Langit.jpg,GunungPutri_20260823_1230_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,141,Tidak Sehat,GunungPutri,GunungPutri,141
+F373,GunungPutri_20260823_1521_Langit.jpg,GunungPutri_20260823_1521_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,141,Tidak Sehat,GunungPutri,GunungPutri,141
+F374,GunungPutri_20260825_1225_Langit.jpg,GunungPutri_20260825_1225_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,145,Tidak Sehat,GunungPutri,GunungPutri,145
+F375,GunungPutri_20260825_1552_Langit.jpg,GunungPutri_20260825_1552_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,142,Tidak Sehat,GunungPutri,GunungPutri,142
+F376,GunungPutri_20260828_1040_Langit.jpg,GunungPutri_20260828_1040_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,146,Tidak Sehat,GunungPutri,GunungPutri,146
+F377,GunungPutri_20260829_1049_Langit.jpg,GunungPutri_20260829_1049_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,139,Tidak Sehat,GunungPutri,GunungPutri,139
+F378,GunungPutri_20260830_1033_Langit.jpg,GunungPutri_20260830_1033_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,148,Tidak Sehat,GunungPutri,GunungPutri,148
+F379,GunungPutri_20260830_1236_Langit.jpg,GunungPutri_20260830_1236_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,141,Tidak Sehat,GunungPutri,GunungPutri,141
+F380,GunungPutri_20260830_1529_Langit.jpg,GunungPutri_20260830_1529_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,137,Tidak Sehat,GunungPutri,GunungPutri,137
+F381,GunungPutri_20260904_1018_Langit.jpg,GunungPutri_20260904_1018_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,157,Sangat Tidak Sehat,GunungPutri,GunungPutri,157
+F382,GunungPutri_20260904_1233_Langit.jpg,GunungPutri_20260904_1233_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,150,Sangat Tidak Sehat,GunungPutri,GunungPutri,150
+F383,GunungPutri_20260904_1554_Langit.jpg,GunungPutri_20260904_1554_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,150,Sangat Tidak Sehat,GunungPutri,GunungPutri,150
+F384,GunungPutri_20260905_1049_Langit.jpg,GunungPutri_20260905_1049_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,135,Tidak Sehat,GunungPutri,GunungPutri,135
+F385,GunungPutri_20260905_1556_Langit.jpg,GunungPutri_20260905_1556_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,125,Tidak Sehat,GunungPutri,GunungPutri,125
+F386,GunungPutri_20260906_1025_Langit.jpg,GunungPutri_20260906_1025_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,150,Sangat Tidak Sehat,GunungPutri,GunungPutri,150
+F387,GunungPutri_20260906_1243_Langit.jpg,GunungPutri_20260906_1243_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,123,Tidak Sehat,GunungPutri,GunungPutri,123
+F388,GunungPutri_20260906_1522_Langit.jpg,GunungPutri_20260906_1522_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,115,Tidak Sehat,GunungPutri,GunungPutri,115
+F389,GunungPutri_20260911_1229_Langit.jpg,GunungPutri_20260911_1229_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,178,Sangat Tidak Sehat,GunungPutri,GunungPutri,178
+F390,GunungPutri_20260912_1223_Langit.jpg,GunungPutri_20260912_1223_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,143,Tidak Sehat,GunungPutri,GunungPutri,143
+F391,GunungPutri_20260912_1540_Langit.jpg,GunungPutri_20260912_1540_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,132,Tidak Sehat,GunungPutri,GunungPutri,132
+F392,GunungPutri_20260913_1049_Langit.jpg,GunungPutri_20260913_1049_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,129,Tidak Sehat,GunungPutri,GunungPutri,129
+F393,GunungPutri_20260913_1219_Langit.jpg,GunungPutri_20260913_1219_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,113,Tidak Sehat,GunungPutri,GunungPutri,113
+F394,GunungPutri_20260918_1230_Langit.jpg,GunungPutri_20260918_1230_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,123,Tidak Sehat,GunungPutri,GunungPutri,123
+F395,GunungPutri_20260919_1050_Langit.jpg,GunungPutri_20260919_1050_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,133,Tidak Sehat,GunungPutri,GunungPutri,133
+F396,GunungPutri_20260919_1209_Langit.jpg,GunungPutri_20260919_1209_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,125,Tidak Sehat,GunungPutri,GunungPutri,125
+F397,GunungPutri_20260920_1205_Langit.jpg,GunungPutri_20260920_1205_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,161,Sangat Tidak Sehat,GunungPutri,GunungPutri,161
+F398,GunungPutri_20260920_1510_Langit.jpg,GunungPutri_20260920_1510_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,138,Tidak Sehat,GunungPutri,GunungPutri,138
+F399,GunungPutri_20260925_1235_Langit.jpg,GunungPutri_20260925_1235_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,145,Tidak Sehat,GunungPutri,GunungPutri,145
+F400,GunungPutri_20260925_1542_Langit.jpg,GunungPutri_20260925_1542_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,143,Tidak Sehat,GunungPutri,GunungPutri,143
+F401,GunungPutri_20260926_1028_Langit.jpg,GunungPutri_20260926_1028_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,193,Sangat Tidak Sehat,GunungPutri,GunungPutri,193
+F402,GunungPutri_20260926_1209_Langit.jpg,GunungPutri_20260926_1209_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,209,Sangat Tidak Sehat,GunungPutri,GunungPutri,209
+F403,GunungPutri_20260927_1047_Langit.jpg,GunungPutri_20260927_1047_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,172,Sangat Tidak Sehat,GunungPutri,GunungPutri,172
+F404,GunungPutri_20260927_1234_Langit.jpg,GunungPutri_20260927_1234_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,191,Sangat Tidak Sehat,GunungPutri,GunungPutri,191
+F405,GunungPutri_20261002_1059_Langit.jpg,GunungPutri_20261002_1059_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,171,Sangat Tidak Sehat,GunungPutri,GunungPutri,171
+F406,GunungPutri_20261002_1238_Langit.jpg,GunungPutri_20261002_1238_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,163,Sangat Tidak Sehat,GunungPutri,GunungPutri,163
+F407,GunungPutri_20261002_1600_Langit.jpg,GunungPutri_20261002_1600_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,140,Tidak Sehat,GunungPutri,GunungPutri,140
+F408,GunungPutri_20261003_1227_Langit.jpg,GunungPutri_20261003_1227_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,135,Tidak Sehat,GunungPutri,GunungPutri,135
+F409,GunungPutri_20261003_1533_Langit.jpg,GunungPutri_20261003_1533_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,130,Tidak Sehat,GunungPutri,GunungPutri,130
+F410,GunungPutri_20261004_1522_Langit.jpg,GunungPutri_20261004_1522_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,127,Tidak Sehat,GunungPutri,GunungPutri,127
+F411,GunungPutri_20261009_1027_Langit.jpg,GunungPutri_20261009_1027_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,111,Tidak Sehat,GunungPutri,GunungPutri,111
+F412,GunungPutri_20261009_1548_Langit.jpg,GunungPutri_20261009_1548_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,127,Tidak Sehat,GunungPutri,GunungPutri,127
+F413,GunungPutri_20261011_1209_Langit.jpg,GunungPutri_20261011_1209_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,166,Sangat Tidak Sehat,GunungPutri,GunungPutri,166
+F414,GunungPutri_20261016_1217_Langit.jpg,GunungPutri_20261016_1217_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,164,Sangat Tidak Sehat,GunungPutri,GunungPutri,164
+F415,GunungPutri_20261016_1557_Langit.jpg,GunungPutri_20261016_1557_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,148,Tidak Sehat,GunungPutri,GunungPutri,148
+F416,GunungPutri_20261017_1058_Langit.jpg,GunungPutri_20261017_1058_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,119,Tidak Sehat,GunungPutri,GunungPutri,119
+F417,GunungPutri_20261017_1251_Langit.jpg,GunungPutri_20261017_1251_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,108,Tidak Sehat,GunungPutri,GunungPutri,108
+F418,GunungPutri_20261018_1026_Langit.jpg,GunungPutri_20261018_1026_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,132,Tidak Sehat,GunungPutri,GunungPutri,132
+F419,GunungPutri_20261018_1239_Langit.jpg,GunungPutri_20261018_1239_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,121,Tidak Sehat,GunungPutri,GunungPutri,121
+F420,GunungPutri_20261018_1533_Langit.jpg,GunungPutri_20261018_1533_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,128,Tidak Sehat,GunungPutri,GunungPutri,128
+F421,GunungPutri_20261022_1037_Langit.jpg,GunungPutri_20261022_1037_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,122,Tidak Sehat,GunungPutri,GunungPutri,122
+F422,GunungPutri_20261022_1244_Langit.jpg,GunungPutri_20261022_1244_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,123,Tidak Sehat,GunungPutri,GunungPutri,123
+F423,GunungPutri_20261022_1530_Langit.jpg,GunungPutri_20261022_1530_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,120,Tidak Sehat,GunungPutri,GunungPutri,120
+F424,GunungPutri_20261023_1021_Langit.jpg,GunungPutri_20261023_1021_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,121,Tidak Sehat,GunungPutri,GunungPutri,121
+F425,GunungPutri_20261023_1219_Langit.jpg,GunungPutri_20261023_1219_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,103,Tidak Sehat,GunungPutri,GunungPutri,103
+F426,GunungPutri_20261023_1549_Langit.jpg,GunungPutri_20261023_1549_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,112,Tidak Sehat,GunungPutri,GunungPutri,112
+F427,GunungPutri_20261024_1038_Langit.jpg,GunungPutri_20261024_1038_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,105,Tidak Sehat,GunungPutri,GunungPutri,105
+F428,GunungPutri_20261024_1218_Langit.jpg,GunungPutri_20261024_1218_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,106,Tidak Sehat,GunungPutri,GunungPutri,106
+F429,GunungPutri_20261024_1521_Langit.jpg,GunungPutri_20261024_1521_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,113,Tidak Sehat,GunungPutri,GunungPutri,113
+F430,GunungPutri_20261025_1055_Langit.jpg,GunungPutri_20261025_1055_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,138,Tidak Sehat,GunungPutri,GunungPutri,138
+F431,GunungPutri_20261030_1043_Langit.jpg,GunungPutri_20261030_1043_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,162,Sangat Tidak Sehat,GunungPutri,GunungPutri,162
+F432,GunungPutri_20261030_1258_Langit.jpg,GunungPutri_20261030_1258_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,114,Tidak Sehat,GunungPutri,GunungPutri,114
+F433,GunungPutri_20261031_1046_Langit.jpg,GunungPutri_20261031_1046_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,116,Tidak Sehat,GunungPutri,GunungPutri,116
+F434,GunungPutri_20261031_1230_Langit.jpg,GunungPutri_20261031_1230_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,145,Tidak Sehat,GunungPutri,GunungPutri,145
+F435,GunungPutri_20261031_1533_Langit.jpg,GunungPutri_20261031_1533_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,123,Tidak Sehat,GunungPutri,GunungPutri,123
+F436,GunungPutri_20261101_1005_Langit.jpg,GunungPutri_20261101_1005_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,145,Tidak Sehat,GunungPutri,GunungPutri,145
+F437,GunungPutri_20261101_1222_Langit.jpg,GunungPutri_20261101_1222_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,125,Tidak Sehat,GunungPutri,GunungPutri,125
+F438,GunungPutri_20261101_1529_Langit.jpg,GunungPutri_20261101_1529_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,109,Tidak Sehat,GunungPutri,GunungPutri,109
+F439,GunungPutri_20261106_1529_Langit.jpg,GunungPutri_20261106_1529_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,109,Tidak Sehat,GunungPutri,GunungPutri,109
+F440,GunungPutri_20261107_1053_Langit.jpg,GunungPutri_20261107_1053_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,118,Tidak Sehat,GunungPutri,GunungPutri,118
+F441,GunungPutri_20261107_1240_Langit.jpg,GunungPutri_20261107_1240_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,108,Tidak Sehat,GunungPutri,GunungPutri,108
+F442,GunungPutri_20261113_1240_Langit.jpg,GunungPutri_20261113_1240_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,113,Tidak Sehat,GunungPutri,GunungPutri,113
+F443,GunungPutri_20261113_1555_Langit.jpg,GunungPutri_20261113_1555_AQI.jpg,GunungPutri,Sesuai,"-6.4123497, 106.94522561",Samsung A52 5G,101,Tidak Sehat,GunungPutri,GunungPutri,101
+F444,Harjamukti_20261107_1507_Langit.jpg,Harjamukti_20261107_1507_AQI.jpg,Harjamukti,Tidak Sesuai,"-6.372378, 106.895223",Samsung S23 FE,109,Tidak Sehat,Harjamukti,Harjamukti,109
+F445,LengkongGudang_20260814_1041_Langit.jpg,LengkongGudang_20260814_1041_AQI.jpg,LengkongGudang,Tidak Sesuai,"-6.291333, 106.663671",Samsung S23 FE,145,Tidak Sehat,LenkongGudang,LengkongGudang,145
+F446,Nagrak_20260906_1501_Langit.jpg,Nagrak_20260906_1501_AQI.jpg,Nagrak,Tidak Sesuai,"-6.389088, 106.945494",Samsung S23 FE,116,Tidak Sehat,Nagrak,Nagrak,116
+F447,Pagedangan_20261101_1508_Langit.jpg,Pagedangan_20261101_1508_AQI.jpg,Pagedangan,Tidak Sesuai,"-6.304341, 106.636721",Samsung S23 FE,110,Tidak Sehat,Pagedangan,Pagedangan,110
+F448,SetuSari_20261020_1203_Langit.jpg,SetuSari_20261020_1203_AQI.jpg,SetuSari,Sesuai,"-6.430156, 107.013371",Xiaomi Redmi 10,170,Sangat Tidak Sehat,SetuSari,SetuSari,170
+F449,SetuSari_20261020_1511_Langit.jpg,SetuSari_20261020_1511_AQI.jpg,SetuSari,Sesuai,"-6.430156, 107.013371",Xiaomi Redmi 10,159,Sangat Tidak Sehat,SetuSari,SetuSari,159
+F450,SetuSari_20261021_1208_Langit.jpg,SetuSari_20261021_1208_AQI.jpg,SetuSari,Sesuai,"-6.430156, 107.013371",Xiaomi Redmi 10,149,Tidak Sehat,SetuSari,SetuSari,149
+F451,SetuSari_20261022_1025_Langit.jpg,SetuSari_20261022_1025_AQI.jpg,SetuSari,Sesuai,"-6.430156, 107.013371",Xiaomi Redmi 10,135,Tidak Sehat,SetuSari,SetuSari,135
+F452,SetuSari_20261022_1215_Langit.jpg,SetuSari_20261022_1215_AQI.jpg,SetuSari,Sesuai,"-6.430156, 107.013371",Xiaomi Redmi 10,135,Tidak Sehat,SetuSari,SetuSari,135
+F453,SetuSari_20261022_1500_Langit.jpg,SetuSari_20261022_1500_AQI.jpg,SetuSari,Sesuai,"-6.430156, 107.013371",Xiaomi Redmi 10,125,Tidak Sehat,SetuSari,SetuSari,125
+F454,SetuSari_20261023_1051_Langit.jpg,SetuSari_20261023_1051_AQI.jpg,SetuSari,Sesuai,"-6.430156, 107.013371",Xiaomi Redmi 10,116,Tidak Sehat,SetuSari,SetuSari,116
+F455,SetuSari_20261023_1228_Langit.jpg,SetuSari_20261023_1228_AQI.jpg,SetuSari,Sesuai,"-6.430156, 107.013371",Xiaomi Redmi 10,107,Tidak Sehat,SetuSari,SetuSari,107
+F456,SetuSari_20261023_1518_Langit.jpg,SetuSari_20261023_1518_AQI.jpg,SetuSari,Sesuai,"-6.430156, 107.013371",Xiaomi Redmi 10,118,Tidak Sehat,SetuSari,SetuSari,118
+F457,SetuSari_20261025_1031_Langit.jpg,SetuSari_20261025_1031_AQI.jpg,SetuSari,Sesuai,"-6.430156, 107.013371",Xiaomi Redmi 10,146,Tidak Sehat,SetuSari,SetuSari,146
+F458,SetuSari_20261026_1031_Langit.jpg,SetuSari_20261026_1031_AQI.jpg,SetuSari,Sesuai,"-6.430156, 107.013371",Xiaomi Redmi 10,128,Tidak Sehat,SetuSari,SetuSari,128
+F459,SetuSari_20261026_1202_Langit.jpg,SetuSari_20261026_1202_AQI.jpg,SetuSari,Sesuai,"-6.430156, 107.013371",Xiaomi Redmi 10,120,Tidak Sehat,SetuSari,SetuSari,120
+F460,SetuSari_20261026_1516_Langit.jpg,SetuSari_20261026_1516_AQI.jpg,SetuSari,Sesuai,"-6.430156, 107.013371",Xiaomi Redmi 10,118,Tidak Sehat,SetuSari,SetuSari,118
+F461,SetuSari_20261027_1013_Langit.jpg,SetuSari_20261027_1013_AQI.jpg,SetuSari,Sesuai,"-6.430156, 107.013371",Xiaomi Redmi 10,166,Sangat Tidak Sehat,SetuSari,SetuSari,166
+F462,SetuSari_20261027_1205_Langit.jpg,SetuSari_20261027_1205_AQI.jpg,SetuSari,Sesuai,"-6.430156, 107.013371",Xiaomi Redmi 10,139,Tidak Sehat,SetuSari,SetuSari,139
+F463,SetuSari_20261027_1501_Langit.jpg,SetuSari_20261027_1501_AQI.jpg,SetuSari,Sesuai,"-6.430156, 107.013371",Xiaomi Redmi 10,118,Tidak Sehat,SetuSari,SetuSari,118
+F464,SetuSari_20261028_1006_Langit.jpg,SetuSari_20261028_1006_AQI.jpg,SetuSari,Sesuai,"-6.430156, 107.013371",Xiaomi Redmi 10,145,Tidak Sehat,SetuSari,SetuSari,145
+F465,SetuSari_20261028_1206_Langit.jpg,SetuSari_20261028_1206_AQI.jpg,SetuSari,Sesuai,"-6.430156, 107.013371",Xiaomi Redmi 10,140,Tidak Sehat,SetuSari,SetuSari,140
+F466,SetuSari_20261028_1525_Langit.jpg,SetuSari_20261028_1525_AQI.jpg,SetuSari,Sesuai,"-6.430156, 107.013371",Xiaomi Redmi 10,129,Tidak Sehat,SetuSari,SetuSari,129
+F467,SetuSari_20261029_1013_Langit.jpg,SetuSari_20261029_1013_AQI.jpg,SetuSari,Sesuai,"-6.430156, 107.013371",Xiaomi Redmi 10,191,Sangat Tidak Sehat,SetuSari,SetuSari,191
+F468,SetuSari_20261029_1204_Langit.jpg,SetuSari_20261029_1204_AQI.jpg,SetuSari,Sesuai,"-6.430156, 107.013371",Xiaomi Redmi 10,153,Sangat Tidak Sehat,SetuSari,SetuSari,153
+F469,SetuSari_20261029_1516_Langit.jpg,SetuSari_20261029_1516_AQI.jpg,SetuSari,Sesuai,"-6.430156, 107.013371",Xiaomi Redmi 10,141,Tidak Sehat,SetuSari,SetuSari,141
+F470,SetuSari_20261030_1049_Langit.jpg,SetuSari_20261030_1049_AQI.jpg,SetuSari,Sesuai,"-6.430156, 107.013371",Xiaomi Redmi 10,174,Sangat Tidak Sehat,SetuSari,SetuSari,174
+F471,SetuSari_20261030_1257_Langit.jpg,SetuSari_20261030_1257_AQI.jpg,SetuSari,Sesuai,"-6.430156, 107.013371",Xiaomi Redmi 10,120,Tidak Sehat,SetuSari,SetuSari,120
+F472,SetuSari_20261030_1516_Langit.jpg,SetuSari_20261030_1516_AQI.jpg,SetuSari,Sesuai,"-6.430156, 107.013371",Xiaomi Redmi 10,121,Tidak Sehat,SetuSari,SetuSari,121
+F473,SetuSari_20261101_1219_Langit.jpg,SetuSari_20261101_1219_AQI.jpg,SetuSari,Sesuai,"-6.430156, 107.013371",Xiaomi Redmi 10,128,Tidak Sehat,SetuSari,SetuSari,128
+F474,SetuSari_20261101_1555_Langit.jpg,SetuSari_20261101_1555_AQI.jpg,SetuSari,Sesuai,"-6.430156, 107.013371",Xiaomi Redmi 10,108,Tidak Sehat,SetuSari,SetuSari,108
+F475,SetuSari_20261102_1100_Langit.jpg,SetuSari_20261102_1100_AQI.jpg,SetuSari,Sesuai,"-6.430156, 107.013371",Xiaomi Redmi 10,120,Tidak Sehat,SetuSari,SetuSari,120
+F476,SetuSari_20261102_1523_Langit.jpg,SetuSari_20261102_1523_AQI.jpg,SetuSari,Sesuai,"-6.430156, 107.013371",Xiaomi Redmi 10,107,Tidak Sehat,SetuSari,SetuSari,107
+F477,SetuSari_20261103_1023_Langit.jpg,SetuSari_20261103_1023_AQI.jpg,SetuSari,Sesuai,"-6.430156, 107.013371",Xiaomi Redmi 10,144,Tidak Sehat,SetuSari,SetuSari,144
+F478,SetuSari_20261103_1247_Langit.jpg,SetuSari_20261103_1247_AQI.jpg,SetuSari,Sesuai,"-6.430156, 107.013371",Xiaomi Redmi 10,125,Tidak Sehat,SetuSari,SetuSari,125
+F479,SetuSari_20261103_1518_Langit.jpg,SetuSari_20261103_1518_AQI.jpg,SetuSari,Sesuai,"-6.430156, 107.013371",Xiaomi Redmi 10,109,Tidak Sehat,SetuSari,SetuSari,109
+F480,SetuSari_20261104_1026_Langit.jpg,SetuSari_20261104_1026_AQI.jpg,SetuSari,Sesuai,"-6.430156, 107.013371",Xiaomi Redmi 10,138,Tidak Sehat,SetuSari,SetuSari,138
+F481,SetuSari_20261104_1520_Langit.jpg,SetuSari_20261104_1520_AQI.jpg,SetuSari,Sesuai,"-6.430156, 107.013371",Xiaomi Redmi 10,121,Tidak Sehat,SetuSari,SetuSari,121
+F482,SetuSari_20261105_1023_Langit.jpg,SetuSari_20261105_1023_AQI.jpg,SetuSari,Sesuai,"-6.430156, 107.013371",Xiaomi Redmi 10,139,Tidak Sehat,SetuSari,SetuSari,139
+F483,SetuSari_20261106_1026_Langit.jpg,SetuSari_20261106_1026_AQI.jpg,SetuSari,Sesuai,"-6.430156, 107.013371",Xiaomi Redmi 10,141,Tidak Sehat,SetuSari,SetuSari,141
+F484,SetuSari_20261106_1256_Langit.jpg,SetuSari_20261106_1256_AQI.jpg,SetuSari,Sesuai,"-6.430156, 107.013371",Xiaomi Redmi 10,122,Tidak Sehat,SetuSari,SetuSari,122
+F485,SetuSari_20261108_1125_Langit.jpg,SetuSari_20261108_1125_AQI.jpg,SetuSari,Sesuai,"-6.430156, 107.013371",Xiaomi Redmi 10,129,Tidak Sehat,SetuSari,SetuSari,129
+F486,SetuSari_20261108_1314_Langit.jpg,SetuSari_20261108_1314_AQI.jpg,SetuSari,Sesuai,"-6.430156, 107.013371",Xiaomi Redmi 10,120,Tidak Sehat,SetuSari,SetuSari,120
+F487,SetuSari_20261108_1548_Langit.jpg,SetuSari_20261108_1548_AQI.jpg,SetuSari,Sesuai,"-6.430156, 107.013371",Xiaomi Redmi 10,104,Tidak Sehat,SetuSari,SetuSari,104
+F488,SetuSari_20261109_1036_Langit.jpg,SetuSari_20261109_1036_AQI.jpg,SetuSari,Sesuai,"-6.430156, 107.013371",Xiaomi Redmi 10,126,Tidak Sehat,SetuSari,SetuSari,126
+F489,SetuSari_20261109_1224_Langit.jpg,SetuSari_20261109_1224_AQI.jpg,SetuSari,Sesuai,"-6.430156, 107.013371",Xiaomi Redmi 10,129,Tidak Sehat,SetuSari,SetuSari,129
+F490,SetuSari_20261110_1035_Langit.jpg,SetuSari_20261110_1035_AQI.jpg,SetuSari,Sesuai,"-6.430156, 107.013371",Xiaomi Redmi 10,129,Tidak Sehat,SetuSari,SetuSari,129
+F491,SetuSari_20261110_1521_Langit.jpg,SetuSari_20261110_1521_AQI.jpg,SetuSari,Sesuai,"-6.430156, 107.013371",Xiaomi Redmi 10,113,Tidak Sehat,SetuSari,SetuSari,113
+F492,SetuSari_20261111_1013_Langit.jpg,SetuSari_20261111_1013_AQI.jpg,SetuSari,Sesuai,"-6.430156, 107.013371",Xiaomi Redmi 10,123,Tidak Sehat,SetuSari,SetuSari,123
+F493,SetuSari_20261111_1523_Langit.jpg,SetuSari_20261111_1523_AQI.jpg,SetuSari,Sesuai,"-6.430156, 107.013371",Xiaomi Redmi 10,110,Tidak Sehat,SetuSari,SetuSari,110
+F494,SetuSari_20261112_1013_Langit.jpg,SetuSari_20261112_1013_AQI.jpg,SetuSari,Sesuai,"-6.430156, 107.013371",Xiaomi Redmi 10,133,Tidak Sehat,SetuSari,SetuSari,133
+F495,SetuSari_20261112_1523_Langit.jpg,SetuSari_20261112_1523_AQI.jpg,SetuSari,Sesuai,"-6.430156, 107.013371",Xiaomi Redmi 10,110,Tidak Sehat,SetuSari,SetuSari,110
+F496,SetuSari_20261113_1043_Langit.jpg,SetuSari_20261113_1043_AQI.jpg,SetuSari,Sesuai,"-6.430156, 107.013371",Xiaomi Redmi 10,117,Tidak Sehat,SetuSari,SetuSari,117
+F497,SrengsengSawah_20260909_1544_Langit.jpg,SrengsengSawah_20260909_1544_AQI.jpg,SrengsengSawah,Tidak Sesuai,"-6.352423, 106.832511",Samsung S23 FE,158,Sangat Tidak Sehat,SrengsengSawah,SrengsengSawah,158
+F498,SungaiLakam_20261107_1000_Langit.jpg,SungaiLakam_20261107_1000_AQI.jpg,SungaiLakam,Tidak Sesuai,"0.995843, 103.423269",Xiaomi 12 Lite,55,Buruk,SungaiLakam,SungaiLakam,55
+F499,SungaiLakam_20261107_1200_Langit.jpg,SungaiLakam_20261107_1200_AQI.jpg,SungaiLakam,Tidak Sesuai,"0.995843, 103.423269",Xiaomi 12 Lite,66,Buruk,SungaiLakam,SungaiLakam,66
+F500,SungaiLakam_20261107_1500_Langit.jpg,SungaiLakam_20261107_1500_AQI.jpg,SungaiLakam,Tidak Sesuai,"0.995843, 103.423269",Xiaomi 12 Lite,65,Buruk,SungaiLakam,SungaiLakam,65
+F501,SungaiLakam_20261108_1201_Langit.jpg,SungaiLakam_20261108_1201_AQI.jpg,SungaiLakam,Tidak Sesuai,"0.995843, 103.423269",Xiaomi 12 Lite,55,Buruk,SungaiLakam,SungaiLakam,55
+F502,SungaiLakam_20261108_1501_Langit.jpg,SungaiLakam_20261108_1501_AQI.jpg,SungaiLakam,Tidak Sesuai,"0.995843, 103.423269",Xiaomi 12 Lite,49,Baik,SungaiLakam,SungaiLakam,49
+F503,SungaiLakam_20261109_1001_Langit.jpg,SungaiLakam_20261109_1001_AQI.jpg,SungaiLakam,Tidak Sesuai,"0.995843, 103.423269",Xiaomi 12 Lite,43,Baik,SungaiLakam,SungaiLakam,43
+F504,SungaiLakam_20261109_1200_Langit.jpg,SungaiLakam_20261109_1200_AQI.jpg,SungaiLakam,Tidak Sesuai,"0.995843, 103.423269",Xiaomi 12 Lite,46,Baik,SungaiLakam,SungaiLakam,46
+F505,SungaiLakam_20261109_1500_Langit.jpg,SungaiLakam_20261109_1500_AQI.jpg,SungaiLakam,Tidak Sesuai,"0.995843, 103.423269",Xiaomi 12 Lite,35,Baik,SungaiLakam,SungaiLakam,35
+F506,SungaiLakam_20261110_1010_Langit.jpg,SungaiLakam_20261110_1010_AQI.jpg,SungaiLakam,Tidak Sesuai,"0.995843, 103.423269",Xiaomi 12 Lite,33,Baik,SungaiLakam,SungaiLakam,33
+F507,SungaiLakam_20261110_1234_Langit.jpg,SungaiLakam_20261110_1234_AQI.jpg,SungaiLakam,Tidak Sesuai,"0.995843, 103.423269",Xiaomi 12 Lite,33,Baik,SungaiLakam,SungaiLakam,33
+F508,SungaiLakam_20261110_1512_Langit.jpg,SungaiLakam_20261110_1512_AQI.jpg,SungaiLakam,Tidak Sesuai,"0.995843, 103.423269",Xiaomi 12 Lite,33,Baik,SungaiLakam,SungaiLakam,33
+F509,SungaiLakam_20261111_1054_Langit.jpg,SungaiLakam_20261111_1054_AQI.jpg,SungaiLakam,Tidak Sesuai,"0.995843, 103.423269",Xiaomi 12 Lite,40,Baik,SungaiLakam,SungaiLakam,40
+F510,SungaiLakam_20261111_1206_Langit.jpg,SungaiLakam_20261111_1206_AQI.jpg,SungaiLakam,Tidak Sesuai,"0.995843, 103.423269",Xiaomi 12 Lite,40,Baik,SungaiLakam,SungaiLakam,40
+F511,SungaiLakam_20261111_1509_Langit.jpg,SungaiLakam_20261111_1509_AQI.jpg,SungaiLakam,Tidak Sesuai,"0.995843, 103.423269",Xiaomi 12 Lite,40,Baik,SungaiLakam,SungaiLakam,40
+F512,SungaiLakam_20261112_1008_Langit.jpg,SungaiLakam_20261112_1008_AQI.jpg,SungaiLakam,Tidak Sesuai,"0.995843, 103.423269",Xiaomi 12 Lite,39,Baik,SungaiLakam,SungaiLakam,39
+F513,SungaiLakam_20261112_1203_Langit.jpg,SungaiLakam_20261112_1203_AQI.jpg,SungaiLakam,Tidak Sesuai,"0.995843, 103.423269",Xiaomi 12 Lite,48,Baik,SungaiLakam,SungaiLakam,48
+F514,SungaiLakam_20261112_1505_Langit.jpg,SungaiLakam_20261112_1505_AQI.jpg,SungaiLakam,Tidak Sesuai,"0.995843, 103.423269",Xiaomi 12 Lite,43,Baik,SungaiLakam,SungaiLakam,43
+F515,SungaiLakam_20261113_1039_Langit.jpg,SungaiLakam_20261113_1039_AQI.jpg,SungaiLakam,Tidak Sesuai,"0.995843, 103.423269",Xiaomi 12 Lite,43,Baik,SungaiLakam,SungaiLakam,43
+F516,SungaiLakam_20261113_1204_Langit.jpg,SungaiLakam_20261113_1204_AQI.jpg,SungaiLakam,Tidak Sesuai,"0.995843, 103.423269",Xiaomi 12 Lite,51,Buruk,SungaiLakam,SungaiLakam,51
+F517,SungaiLakam_20261113_1505_Langit.jpg,SungaiLakam_20261113_1505_AQI.jpg,SungaiLakam,Tidak Sesuai,"0.995843, 103.423269",Xiaomi 12 Lite,58,Buruk,SungaiLakam,SungaiLakam,58
+F518,TanjungDuren_20261028_1533_Langit.jpg,TanjungDuren_20261028_1533_AQI.jpg,TanjungDuren,Tidak Sesuai,"0.995843, 103.423269",Samsung S23 FE,128,Tidak Sehat,TanjungDuren,TanjungDuren,128
+F519,TanjungDuren_20261101_1231_Langit.jpg,TanjungDuren_20261101_1231_AQI.jpg,TanjungDuren,Tidak Sesuai,"0.995843, 103.423269",Samsung S23 FE,121,Tidak Sehat,TanjungDuren,TanjungDuren,121
+F520,TanjungDuren_20261104_1559_Langit.jpg,TanjungDuren_20261104_1559_AQI.jpg,TanjungDuren,Tidak Sesuai,"0.995843, 103.423269",Samsung S23 FE,119,Tidak Sehat,TanjungDuren,TanjungDuren,119
+F521,TanjungDuren_20261105_1301_Langit.jpg,TanjungDuren_20261105_1301_AQI.jpg,TanjungDuren,Tidak Sesuai,"0.995843, 103.423269",Samsung S23 FE,130,Tidak Sehat,TanjungDuren,TanjungDuren,130
+F522,Tomang_20260917_1215_Langit.jpg,Tomang_20260917_1215_AQI.jpg,Tomang,Tidak Sesuai,"-6.168686, 106.791585",Samsung S23 FE,147,Tidak Sehat,Tomang,Tomang,147
